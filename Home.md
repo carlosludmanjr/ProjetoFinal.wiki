@@ -11,4 +11,4 @@
 * chave para a verificação que o objeto realmente pertence àquela pessoa; busca inteligente (organizar por produto, depois por cor, depois por características do produto); 
 * classes de objetos pré-definidas; 
 * interface do objeto com: nome do objeto, local encontrado, data encontrado, descrição, telefone e email para contato, foto;
-*Alertar se um objeto com as características desejadas foi encontrado
+* Alertar se um objeto com as características desejadas foi encontrado
