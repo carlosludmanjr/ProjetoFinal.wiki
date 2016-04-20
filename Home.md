@@ -1,0 +1,13 @@
+#Welcome to the ProjetoFinal wiki of Carlos, Rene and Romano!#
+
+***
+
+**Ideia Geral**: Plataforma de compartilhamento de objetos perdidos. Aplicativo Desktop.
+
+**O que pode ser utilizado** : Python, Flask e Nuvem.
+
+**O que deve ter**: 
+* dois atores, um usuário que postara o objeto perdido, outro usuario que quer encontrar o objeto perdido; 
+* chave para a verificação que o objeto realmente pertence àquela pessoa; busca inteligente (organizar por produto, depois por cor, depois por características do produto); 
+* classes de objetos pré-definidas; 
+* interface do objeto com: nome do objeto, local encontrado, data encontrado, descrição, telefone e email para contato, foto;
