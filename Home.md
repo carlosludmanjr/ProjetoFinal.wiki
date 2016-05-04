@@ -15,5 +15,11 @@
 * Alertar se um objeto com as características desejadas foi encontrado
 
 ![Principal](https://github.com/carlosludmanjr/ProjetoFinal/blob/master/20160427_173153.jpg)
+
+Tela principal do nosso programa.Sua função é organizar os produtos que estão cadastrados como perdidos e dar a opção a pessoa que perdeu de achar seu produto.
 ![Achado](https://github.com/carlosludmanjr/ProjetoFinal/blob/master/20160427_173155.jpg)
+
+Tela de item achado e solicitado.Sua função é detalhar os produtos e ter a opção de solicitação desse produto através de email e telefone.
 ![perdido](https://github.com/carlosludmanjr/ProjetoFinal/blob/master/20160427_173159.jpg)
+
+Tela de item a cadastrar.Sua função é dar os dados do produto que se achou para ser colocado na tela pricipal afim de achar seu dono.
