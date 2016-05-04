@@ -1,4 +1,3 @@
-#Welcome to the ProjetoFinal wiki of Carlos, Rene and Romano!#
 
 ***
 
@@ -17,3 +16,4 @@
 
 ![Principal](https://github.com/carlosludmanjr/ProjetoFinal/blob/master/20160427_173153.jpg)
 ![Achado](https://github.com/carlosludmanjr/ProjetoFinal/blob/master/20160427_173155.jpg)
+![perdido](https://github.com/carlosludmanjr/ProjetoFinal/blob/master/20160427_173159.jpg)
